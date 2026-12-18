@@ -1,0 +1,36 @@
+
+#formulario{
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   
+}
+.nome{
+    margin: 2px;
+}
+.email{
+    margin: 2px;
+}
+.assunto{
+    margin: 2px;
+}
+.qual{
+    margin: 2px;
+}
+.mensagem{
+    margin: 2px;
+}
+.tel{
+    margin: 2px;
+}
+.autorizar{
+    margin: 2px;
+}
+#butao{
+    background-color: rgb(143, 143, 143);
+    border-radius: 15px;
+    cursor: pointer;
+    
+}
+body{
+    background-color: rgb(190, 41, 41);
+    text-align: center;
+}

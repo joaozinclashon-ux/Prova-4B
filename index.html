@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato/Suporte</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .erro {
+            color: #c62828;
+            font-size: 0.875rem;
+            display: block;
+            margin-top: 4px;
+        }
+        .campo-invalido {
+            border: 1px solid #c62828;
+        }
+    </style>
+</head>
+<body>
+    <h1>Contato/Suporte</h1>
+
+    <form id="formulario" novalidate>
+        <div>
+            <label for="nome">Nome:</label>
+            <input class="nome" type="text" id="nome" placeholder="Digite seu nome">
+            <small id="erro-nome" class="erro"></small>
+        </div>
+
+        <div>
+            <label for="email">Email:</label>
+            <input class="email" type="email" id="email" placeholder="exemplo@dominio.com">
+            <small id="erro-email" class="erro"></small>
+        </div>
+
+        <div>
+            <p>Assunto:</p>
+            <select class="assunto" name="duvida" id="duvida">
+                <option value="duvida">duvida</option>
+                <option value="reclamacao">reclamação</option>
+                <option value="sugestao">Sugestão</option>
+                <option value="outro">Outro</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="qual">Assunto específico:</label>
+            <input class="qual" type="text" id="qual" placeholder="Digite o assunto">
+        </div>
+
+        <div>
+            <label for="mensagem">Mensagem:</label>
+            <input class="mensagem" type="text" id="mensagem" minlength="10" maxlength="300" placeholder="Motivo do contato (10 a 300 caracteres)">
+            <small id="erro-mensagem" class="erro"></small>
+        </div>
+
+        <div>
+            <label for="telefone">Telefone para contato:</label>
+            <input class="tel" type="tel" id="telefone" maxlength="15" placeholder="(99) 99999-9999">
+            <small id="erro-telefone" class="erro"></small>
+        </div>
+
+        <div>
+            <span>Autorizo contato:</span>
+            <label for="autorizar-sim">
+                <input class="autorizar" type="radio" name="autorizar" id="autorizar-sim" value="sim">Sim
+            </label>
+            <label for="autorizar-nao">
+                <input class="autorizar" type="radio" name="autorizar" id="autorizar-nao" value="nao">Não
+            </label>
+        </div>
+
+        <div>
+            <button type="submit" id="butao">Enviar</button>
+        </div>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
